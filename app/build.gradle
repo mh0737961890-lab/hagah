@@ -5,7 +5,7 @@ android {
     compileSdk 34
     defaultConfig {
         applicationId "il.hagah.tts"
-        minSdk 21
+        minSdk 24
         targetSdk 34
         versionCode((System.getenv("GITHUB_RUN_NUMBER") ?: "1").toInteger())
         versionName "0.9." + (System.getenv("GITHUB_RUN_NUMBER") ?: "0")
