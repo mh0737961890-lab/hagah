@@ -36,6 +36,13 @@ android {
         targetCompatibility JavaVersion.VERSION_1_8
     }
     lint { checkReleaseBuilds false }
+    packaging {
+        jniLibs {
+            excludes += ["lib/x86/**", "lib/x86_64/**"]
+            // sherpa-onnx is statically linked; keep the copy that matches the Java API
+            pickFirsts += ["**/libonnxruntime.so"]
+        }
+    }
 }
 
 dependencies {

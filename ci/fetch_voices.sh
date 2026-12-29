@@ -29,3 +29,8 @@ gh release download "v$SHERPA" -R k2-fsa/sherpa-onnx -p "sherpa-onnx-static-link
 
 (cd "$V" && find he en -type f | sort > files.txt)
 du -sh "$V"
+
+# show what the engine library needs (helps explain native library clashes)
+unzip -l app/libs/sherpa-onnx.aar | grep '\.so' | grep -E 'arm64|x86/'
+unzip -o -q app/libs/sherpa-onnx.aar jni/arm64-v8a/libsherpa-onnx-jni.so -d build-tmp/aar
+readelf -d build-tmp/aar/jni/arm64-v8a/libsherpa-onnx-jni.so | grep NEEDED
