@@ -24,7 +24,7 @@ jobs:
         run: gradle --no-daemon testReleaseUnitTest assembleRelease
       - name: Voice samples
         run: |
-          pip install numpy onnxruntime renikud-onnx sherpa-onnx
+          pip install numpy onnxruntime renikud-onnx sherpa-onnx==1.13.6
           python ci/samples.py
       - name: Publish
         run: |
