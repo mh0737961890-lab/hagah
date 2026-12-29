@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">הַגָּה</string>
+    <string name="shortcut">הקראת הלוח</string>
+    <string name="licenses">קול עברי: piper-he-noa מאת thewh1teagle, רישיון CC BY 4.0\nהגייה: renikud, רישיון CC BY 4.0\nקול אנגלי: Piper en_US-ljspeech (מאגר LJSpeech, נחלת הכלל)\nמנוע: sherpa-onnx (Apache 2.0), ONNX Runtime (MIT), eSpeak NG (GPL-3.0)\nקריאת PDF: PdfBox-Android (Apache 2.0)\n\nהאפליקציה מופצת ברישיון GPL-3.0.</string>
+</resources>

@@ -1,0 +1,7 @@
+build/
+build-tmp/
+.gradle/
+app/libs/
+app/src/main/assets/
+*.keystore
+*.jks

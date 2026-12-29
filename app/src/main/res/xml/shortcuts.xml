@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="clip" android:enabled="true" android:icon="@drawable/ic_logo" android:shortcutShortLabel="@string/shortcut">
+        <intent android:action="il.hagah.READ_CLIPBOARD" android:targetPackage="il.hagah.tts" android:targetClass="il.hagah.tts.MainActivity" />
+    </shortcut>
+</shortcuts>
